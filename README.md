@@ -68,11 +68,6 @@ Before ACL Digital, I spent years building trading systems: HFT platforms on co-
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=jayeshdas&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=9ca3af&icon_color=ffffff" alt="GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jayeshdas&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=9ca3af" alt="Top languages" height="165" />
-
-<br/>
-
 <img src="https://streak-stats.demolab.com/?user=jayeshdas&hide_border=true&background=0d1117&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=9ca3af&dates=9ca3af" alt="GitHub streak" />
 
 </div>
