@@ -68,7 +68,7 @@ Before ACL Digital, I spent years building trading systems: HFT platforms on co-
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=jayeshdas&hide_border=true&background=0d1117&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=9ca3af&dates=9ca3af" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=jayeshdas&hide_border=true&background=0d1117&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=9ca3af&dates=9ca3af&stroke=374151" alt="GitHub streak" />
 
 </div>
 
