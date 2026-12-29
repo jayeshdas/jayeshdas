@@ -1,180 +1,48 @@
-<div align="center">
+# Hi, I am Jayesh Das
 
-# Hi, I'm Jayesh Das 👋
+### Lead Software Engineer at ACL Digital
 
-### Senior Software Engineer • AI • Cloud • Data Engineering
+I build real-time systems where performance and reliability actually matter. My work spans GenAI products, cloud platforms, data engineering and low-latency trading systems.
 
-Building scalable AI platforms, cloud-native applications, and modern data engineering solutions.
+## About me
 
-<p>
+I have 6 years of experience building backend platforms with Python. These days my focus is on Generative AI, cloud architecture on AWS and Azure, and data pipelines that businesses can trust.
 
-<a href="mailto:jayeshdas786@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+Before ACL Digital, I spent years building trading systems: HFT platforms on co-location infrastructure, algorithmic and retail trading platforms, a crypto trading platform on the Binance API, and risk management systems. That background taught me to care about latency, clean APIs and monitoring that catches problems before users do.
 
-<a href="https://www.linkedin.com/in/jayesh-das/">
-<img src="https://img.shields.io/badge/LinkedIn-Jayesh_Das-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+## What I am working on
 
-<a href="https://github.com/jayeshdas">
-<img src="https://img.shields.io/github/followers/jayeshdas?style=for-the-badge&logo=github"/>
-</a>
+- GenAI applications with Azure OpenAI, including sensitive information detection and AI-driven API test generation
+- Cloud monitoring for AWS and Azure accounts, with proactive health notifications
+- Enterprise billing automation with Python ETL, Azure Data Factory and Dynamics 365 Business Central
+- Code and requirements synchronization using semantic vector embeddings
 
-</p>
+## Tech I use
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&center=true&vCenter=true&width=750&lines=Senior+Software+Engineer;Building+AI+Powered+Applications;Cloud+Architecture+%7C+AWS+%7C+Azure;Microsoft+Fabric+%7C+Snowflake;Backend+Engineer+%7C+Python+Developer"/>
+**Languages:** Python, JavaScript, SQL, C++, Java
 
-</div>
+**Backend:** FastAPI, Django REST Framework, Flask, Celery
 
----
+**Frontend:** React
 
-# About Me
+**Cloud and DevOps:** AWS (SageMaker, Lambda, ECR, EKS, S3, RDS), Azure (OpenAI, Data Factory, Key Vault, ACR, ACI), Docker, Kubernetes, Jenkins, Terraform, CI/CD
 
-I'm a Senior Software Engineer with experience designing scalable backend systems, AI-powered applications, and enterprise cloud solutions.
+**Data:** PostgreSQL, PgBouncer, Redis, Microsoft SQL Server, Snowflake, Vector Databases, ETL
 
-My primary focus is building reliable software that combines cloud architecture, data engineering, and Generative AI to solve real business problems.
+**Messaging and real-time:** Apache Kafka, RabbitMQ, ZeroMQ, WebSockets
 
-### Currently Working On
+**AI:** Generative AI, Azure OpenAI, OpenAI, RAG, LangChain, LangGraph, AI Agents, NLP
 
-- AI Agents
-- Large Language Models (LLMs)
-- Microsoft Fabric
-- Snowflake Data Engineering
-- Azure Data Factory
-- Cloud-native Microservices
-- AWS & Azure Architecture
+## How I like to build
 
----
+- Event-driven systems that stay fast under load
+- Clean, well documented APIs with OpenAPI
+- Connection pooling and latency optimization where it counts
+- Monitoring and alerting that speaks up before users have to
 
-# Technology Stack
+## Connect
 
-## Languages
+- LinkedIn: https://www.linkedin.com/in/jayesh-das/
+- GitHub: https://github.com/jayeshdas
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript"/>
-</p>
-
-## Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,django,nodejs,flask"/>
-</p>
-
-## Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,html,css"/>
-</p>
-
-## Cloud
-
-<p>
-<img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,linux"/>
-</p>
-
-## Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis"/>
-</p>
-
-### Data Engineering
-
-- Snowflake
-- Microsoft Fabric
-- Azure Data Factory
-- SQL Server
-- PostgreSQL
-
-### Messaging
-
-- Apache Kafka
-- RabbitMQ
-- Redis Streams
-
-### AI
-
-- OpenAI
-- Azure OpenAI
-- LangChain
-- LangGraph
-- MCP
-- RAG
-- Vector Databases
-- AI Agents
-
----
-
-# Professional Expertise
-
-✔ AI Application Development
-
-✔ Enterprise Backend Development
-
-✔ Cloud Architecture
-
-✔ REST APIs
-
-✔ Event Driven Systems
-
-✔ Data Pipelines
-
-✔ ETL Solutions
-
-✔ Distributed Systems
-
-✔ Microservices
-
-✔ Performance Optimization
-
----
-
-# Featured Projects
-
-### AI & GenAI
-
-- AI Document Intelligence
-- Multi-Agent Applications
-- Prompt Engineering Frameworks
-- LLM Integrations
-
-### Cloud
-
-- AWS Serverless Applications
-- Azure Cloud Solutions
-- Secure Authentication Systems
-
-### Data Engineering
-
-- Microsoft Fabric Pipelines
-- Snowflake ETL Pipelines
-- Enterprise Billing Automation
-
----
-
-# Let's Connect
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/jayesh-das/">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="mailto:jayeshdas786@gmail.com">
-<img src="https://img.icons8.com/color/48/gmail-new.png"/>
-</a>
-
-<a href="https://github.com/jayeshdas">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-</p>
-
----
-
-<div align="center">
-
-*"Building scalable software with AI, Cloud, and Data."*
-
-</div>
-
+What I care about is simple. Systems should stay fast under load, APIs should be clean, and monitoring should catch problems before users do.
